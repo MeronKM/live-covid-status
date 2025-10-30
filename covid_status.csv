@@ -1,0 +1,6 @@
+DeviceID,DeviceName,Status,Temperature_C,LastUpdated
+A001,Pump Station 1,Online,22.4,2025-10-30T09:15:00Z
+A002,Valve Controller 2,Offline,0.0,2025-10-30T09:10:00Z
+A003,Booster Pump 3,Maintenance,19.6,2025-10-30T09:12:00Z
+A004,Pressure Sensor 4,Online,21.1,2025-10-30T09:14:00Z
+A005,Flow Meter 5,Online,20.7,2025-10-30T09:13:00Z
